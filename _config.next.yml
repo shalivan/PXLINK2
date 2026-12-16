@@ -1,0 +1,15 @@
+scheme: Muse
+darkmode: true
+menu:
+  home: / || fa fa-home
+  Notes: /notes/ || fa fa-book
+  categories: /categories/ || fa fa-layer-group
+local_search:
+  enable: true
+vendors:
+  local_search: /js/search-db.js
+post_meta:
+  created_at: false
+  updated_at:
+    enable: false
+post_navigation: false

@@ -1,0 +1,23 @@
+---
+title: .HIP
+tags:
+  - Links
+  - Houdini
+description: List
+permalink: /hips/
+---
+
+
+
+[Basic flips](/src/hip/DOP_FLIP.hiplc)
+
+
+[Basic Groom](/src/hip/SOP_Groom.hiplc)    
+
+[Vellum SOP](/src/hip/DOP_VellumSOP.hiplc)   
+
+
+[SOP L-system](/src/hip/SOP_L.hiplc)
+
+
+[SOP_PDG.hiplc](/src/hip/SOP_PDG.hiplc)

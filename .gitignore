@@ -1,0 +1,14 @@
+/pxl_ink_old/
+/_COPY_UNPUBLISHED/
+/node_modules/
+/public/
+/db.json
+/dist/
+/_pages.yml
+/_multiconfig.yml
+/source/_drafts/
+.obsidian/
+.trash/
+.DS_Store
+Thumbs.db
+*.log

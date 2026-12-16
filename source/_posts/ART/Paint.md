@@ -1,0 +1,113 @@
+---
+title: Paint
+categories:
+  - ART
+tags:
+  - Art
+description: RAW
+permalink: /paint/
+aliases:
+  - paint
+---
+> [[Art]]  [[Color]]
+
+
+
+### Drawing 
+- observational drawing - accuracy. pay attention to details: shapes proportions shading texture 
+- structural drawing 
+- expressive drawing 
+https://youtu.be/OfG-uopLzio
+
+# Draw
+
+- Practice one line not multiple in same place
+- relax arm, let lines flow  
+- Flip  for perspective correction   
+- Thumbnails for detail correction   
+- B&W for valor correction  
+
+###  Line drawing
+
+`Line weight` (thickness):
+- areas of shadow
+- areas of form overlap
+- corners creases like ao
+- area with weight  (usually bottom)
+- On focal point (where u should look)
+- Detail Control: Most details on: Focal point / silhouettes
+
+`Contour lines` indicate forms. (across form) give dimension. Like a directional texture on object. overlap lines to add more 3d, avoid paralel lines (flat )
+`Fill` with light gray marker Build slowly  
+`Highlights` - Paper not always white 100% so you can add little bit of   with white paint.
+
+
+#### Shadows
+create shilluet, can be exagerated, change value balance on image
+---
+
+# Paint
+
+
+- start with big forms then refine
+- basics: dark mid light/ fore mid back-ground   
+
+- darks are easy to get drker and light to get lighter so left some contrast to refine and add during process
+- softer gradiend and sharper, crisper places  
+
+
+## Value
+color change in light conditions.  (Green is in middle so it can change even more) so take care about value first.
+
+- **Light values** - more light > more contrast > brain faster recognize in perfect conditions we have balance because of eye adaptation.
+- **Atmosphere changed value** and add depth  (far less contrast and lighten , near local value and darker)
+- **Local values** - Different materials have local values  cause of color.
+but you need to have harmony in values to  communicate forms. if good and clear local values  you can read nicely even in flat lighting
+
+#### Contrast   
+- `Value` high key painting has a `high-value` scale (light) vs `low-value` scale (dark).  
+- `Hue/Saturation`  
+- `Edge`  
+- `Proximity`  
+- `Texture` (material), `Shape`
+
+
+## Paints
+`Acryl` - spray - for metals, need a few layers
+`Oil` -
+do łazienki - z latextem
+
+
+# Paint Wood
+
+- 
+
+# Varnish / lacquer
+ lacquer, varnish, enamel, dope, lacker
+
+
+Druk na materiale:
+
+
+
+----------------
+
+MALOWANIE DESKI
+
+
+waterproof polyurethane varnish
+https://spraypaintersden.com/best-clear-coat-for-snowboard/
+http://skibuilders.com/phpBB2/viewtopic.php?t=5002
+
+https://allegro.pl/oferta/elastyczna-farba-do-pontonu-gumy-vinylu-skory-9737854734
+- Ja używam uelastyczniacza marki NEXA AUTOCOLOR :wink:
+- Lakierem akrylowym do tworzyw sztucznych
+- lakiery epoksydowe. trudny temat, lakier nieprawdopodobnie szybko wiąże, bez doświadczenia może być problem
+
+https://www.olx.pl/d/oferta/zywica-epoksydowa-kompleksowe-wykonanie-malowanie-balkon-garaz-taras-CID619-IDsHtdr.html
+
+odporny na wode temperature i elastyczny
+https://farbyspecjalistyczne.pl/kontakt/
+
+Epoxy Resin black !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+https://culturehustle.com/collections/black/products/black-3-0-the-worlds-blackest-black-acrylic-paint-150ml

@@ -1,0 +1,22 @@
+---
+title: VFX
+categories:
+  - ART
+tags:
+  - Art
+  - Design
+  - 3D
+  - CG
+description: VFX
+permalink: /vfx/
+aliases:
+  - vfx
+---
+[[Art|art]]
+[[U_Niagara|niagara]]
+[[02-01-01-U_Niagara_Module|niagaramodules]]
+[[03-01-01-U_Niagara_Interfaces|niagaraintrerfaces]]
+
+
+https://blog.playstation.com/2021/01/12/how-stunning-visual-effects-bring-ghost-of-tsushima-to-life/
+https://www.gdcvault.com/play/1025132/Frostbite-GPU-Emitter-Graph

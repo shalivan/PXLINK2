@@ -1,0 +1,487 @@
+---
+title: U PCG
+description: RAW
+categories:
+  - PXL
+tags:
+  - Unreal
+  - Tech
+  - Art
+  - RealTime
+  - GameDev
+  - GFX
+  - Procedural
+  - Node
+permalink: /upcg/
+aliases:
+  - upcg
+---
+Related notes: [Procedural](/procedural/), [Level Design](/leveldesign/)
+ {% comment %}  [[Procedural|procedural]] [[LevelDesign|leveldesing]] {% endcomment %}
+
+# [PCG](https://docs.unrealengine.com/5.2/en-US/procedural-content-generation-overview/)
+Data driven Scriptable procedural content framework.  PCG is **data transformation pipeline** Spawn meshes on points. We can **cache** and reuse calculations. Dependences: you can remove points from bigger assembly. You can spawn on level or on runtime. Smaller detail (without collision which is expensive to spawn) should be spawned Runtime to not overload RAM. 
+- PCG Graph - with instances
+- PCG BP 
+- PCG Actor component 
+
+
+
+Useful tips:
+- **Subgraphs** -use as fn [Use graph inside other graph](https://youtu.be/9T8KvzJ07oQ)
+- **Tags** 
+	- PCG > Utilities > Actor Tagger > EUW_Actor_Tagger 
+- **Data Assets** >> struct (with mesh information )
+### Shortcuts 
+`A` - Attributes 
+`D` - Draw
+`E` - Enable              
+## Attribute & Property 
+- **Static Attributes**:
+	- `$Density` -  A density of 0 is black, and a density of 1 is white.
+	- `$Scale`, `$Position.z`
+	- `@Last` -  dynamic attribute that was manipulated by the previous node.
+- **Dynamic Attributes**:
+	-  Runtime, and stored as part of the **Metadata** of the graph data
+- **Graph Parameters**
+	-  Customizable graphs
+ 
+## Extents
+- `Bounds Modifier` - Change position  (similar to extent)
+- `Extents Modifier` - Change scale of boxes   (Bounds.Max-Bounds.Min)/2
+
+
+
+# Pipeline
+Goal is to **store as little per point as possible** than use points to spawn with global simple graph. 
+
+#### Generate points PCG: 
+Source > Transform > Filter > Resolve attributes
+- Hierarchy aware. Add grid size to serialize at per-cell level / Prefer more smaller volumes / 
+- `Output` node. “publish data to the PCG pipeline” - everything will be serialized - on pcg component you can find `Generated Graph Output`s
+- eventually `Save PCG Data Asset` “serialize data as a standalone asset”
+
+#### Spawn PCG: 
+Spawn partitioned Offline or runtime GPU
+
+
+- `PCG Component data`
+	- use with tag and overlap self
+
+#### Data Registry 
+
+- Data Asset = lookup table
+- points store `SpawnId`
+- PCG resolves:
+
+SpawnId → Mesh / Materials / Settings
+
+
+
+
+
+
+# Generation modes
+
+### Offline
+- Default
+### On Demand 
+- BP nodes:
+	-  `Generate` BP node - with PCG target will regenerate (force to generate even if not been before)
+	- `Set Seed` -  Set Seed of given PCG actor
+### Runtime 
+- PCG component details:
+	- [x] `Generation tirgger` Runtime 
+	- [ ] Overrid GEneration Radii > Shedule policy class
+		- [ ] 
+ - Actor: `PCG World Actor`: 
+	- [v] Treat Editor Viewport as a runtime generation source
+
+----
+
+# Partition
+For large volumes - When enabled is moving generated meshes to partition actor. 
+You want to set it up with: `Runtime` gen and `HLOD Actors`
+
+How to enable:
+- PCG: 
+	- [x] Class settings: `Use hierarchical gen`
+	- HiGen Default Grid Size Can be UB - unbounded (3200)
+- PCG component details:
+	- [x] `Is Partitioned`
+- Grid Size
+	- Set up `partition grid size` in PCG world actor
+
+Cavoites
+- If leftovers `Tools` > `PCG Framework`> `Delete all uinbused PCG partition actors`
+- `Self` is now partition actor sow will copy created points to center of all partitions  (`Original` should fix) and then maybe need to resolve intersections 
+
+
+## Partition rule
+
+Each point must belong to **exactly one cell**
+
+Fix:
+
+- `Cull Points by Actor Bounds`  
+    OR
+- compute cell index from XY
+
+Otherwise:
+
+- duplicates
+- wrong positions
+- floating grass
+---
+
+# Hierarchical Generation
+Allow for referencing points on grid
+
+- PCG - `Graph settings`: 
+	- `Grid Size` node - **Gates** to force downstream graph in given size. 
+		- Can compute on higher and used on lower grid size
+		- Only smaller (64) grid sizes can use data from bigger (128) high gen default grid size (Bigger Grid size for big / smaller values for grass)
+- PCG node - `Grid Size`
+		- [ ] off : Ignore self hits 
+		- [ ] collision
+		- `PCG Component data` - Get data from offline  (select by tag)
+	-  Projection to : `World Ray Hit Query`
+	- `Gather` node - if you want wait for other nodes 
+
+
+# GPU
+
+**grass maps / RVT on GPU**
+
+Use:
+
+- Grass Maps → XY mask
+- RVT → height / custom data
+
+# World Actor PCG 
+
+partition size 
+
+# Biome Core 
+
+Root Asset table : Attribute set table 
+
+
+# Switch to BP / dynamic 
+
+
+---
+## I/O
+
+- `Save PCG Data Asset` - Export 
+- `Level Instance` to PCG:
+	- `Asseet Action` > `Create PCG Asset From level`. Then drag to PCG Graph (`Load PCG Data Asset`)
+	- Add tags to `StaticMeshes` in level instance (Then `RMB` and: `update assets`) > Those attributes can be read in PCG and filter by `AttributeFilter`
+	
+
+
+```
+#### Offline to Runtime
+offline 
+- Output point with labels
+- mesh spawn can modify bounds so sometimes (trees) need to disable modify bounds on static mesh spawner 
+```
+
+## Dictionary
+
+- `Get Actor Data` Get Componen by class
+- `Merge Attributes` - 
+- `Save PCG Asset` - Save data to asset
+BP 
+	- spline 
+	- pcg with grammar 
+	- 
+https://youtu.be/j3ke6MmcaeY?t=359
+
+---
+
+# PCG Nodes 
+
+- `Attribute operation` - duplicate attribute with different name 
+- 'Math' - 
+## Create Points
+You can get points out from spatial data - points, volume, mesh, landscape 
+
+- `Create points Grid` - Create grid of points in 0,0,0. 
+	 - Grid Extent -  wielkość siatki 
+	 - Cell size - wielkość 
+- `Get Landscape Data` > `Surface Sampler`  - sample landscape points  Landscape is surface >surface is spatial data 
+- `GetSplineData`  > `Spline Sampler`- sample spline 
+- `Mesh Sampler`
+- `Mesh to points`  - slower than sampler
+
+## Get Data 
+- `Get Actor Data`
+	- Actor filter: Patent / Root / All World actors (can be slow) /  
+	- Mode: data from property can be used as attribute 
+- `Get Primitive Data`
+
+| Aspect                  | **Get Actor Data**                                             | **Get Primitive Data**                                                   |
+| ----------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| **Source level**        | Actor-level                                                    | Component / primitive-level (StaticMeshComponent, ISM, HISM, etc.)       |
+| **Granularity**         | 1 point per **actor**                                          | 1 point per **primitive/component instance**                             |
+| **Hierarchy awareness** | Can traverse actor hierarchy (Parent / Root / All)             | No hierarchy, reads raw primitives directly                              |
+| **Filtering**           | Actor class, tags, selection scope (Parent / Root / All World) | Component type, mesh, tags (more low-level)                              |
+| **Data access**         | Can expose **actor properties as attributes**                  | Limited to **primitive data** (transform, bounds, material, custom data) |
+| **Transform source**    | Actor transform (root)                                         | Per-component or per-instance transform                                  |
+| **Instancing support**  | Weak (actors don’t represent instances well)                   | Strong (handles ISM/HISM efficiently)                                    |
+| **Performance cost**    | **Higher** (especially “All World Actors”)                     | **Lower** and more scalable                                              |
+| **Scaling behavior**    | Scales with number of actors                                   | Scales with number of primitives/instances (more predictable)            |
+| **Memory overhead**     | Higher (actor metadata, reflection)                            | Lower (direct data extraction)                                           |
+| **Typical bottleneck**  | Actor iteration + reflection/property access                   | Mostly transform extraction (cheap)                                      |
+| **Best use case**       | Gameplay-driven data, blueprint properties, logic              | Rendering/placement data, large-scale PCG, foliage/ISM pipelines         |
+| **When NOT to use**     | Large open worlds with many actors                             | When you need actor-specific logic/variables                             |
+## Project Points 
+- `Projection` - can project data 
+## Filters Density 
+
+White and Black gradient on preview boxes.  
+- `Density Filter`  - min max on Density (point filter specific version)
+- `Density remap` - remap
+- `Density Noise` - 
+
+
+
+
+
+## Spatial Filters
+
+Nodes that compare one spatial dataset against another: points, bounds, splines, volumes, surfaces.
+
+- `Difference` Removes data from the main source using another dataset as a mask.
+	- depends heavily on point bounds,  if results are wrong, fix point bounds/extents with `Bounds Modifier`
+
+-  `Intersection` Keeps only data that overlaps another dataset.
+	- select points inside spline area keep only points overlapping landscape/volume/biome mask
+
+- `Distance` Computes or filters by distance between datasets.
+	- select points within radius of another point cloud
+- `Point Filter`  <<< target attribute  (simpler version is density filter )
+	- i.e.: by landscape layer 
+- `Attribure Filter` - Surface sampler , sample material >>> AF:  
+
+| Aspect                  | **Difference**                                           | **Intersection**                                    | **Distance**                                      | **Point Filter**                                          |
+| ----------------------- | -------------------------------------------------------- | --------------------------------------------------- | ------------------------------------------------- | --------------------------------------------------------- |
+| **Filter type**         | Spatial / boolean subtract                               | Spatial / boolean overlap                           | Spatial distance / falloff                        | Attribute / per-point condition                           |
+| **Main idea**           | Keep source points **outside** mask                      | Keep source points **inside** mask                  | Compute/filter by distance to other data          | Keep points that pass a value test                        |
+| **Inputs**              | Source + Difference mask                                 | Primary Source + mask/source                        | Source + target data                              | One point cloud                                           |
+| **Typical source**      | Grass/resource points                                    | Grass/resource points                               | Grass/resource points                             | Any point cloud                                           |
+| **Typical mask/target** | Spline interior, volume, blocker points, tree bounds     | Spline interior, biome zone, volume, landscape area | Roads, trees, water edge, spline samples          | `$Density`, slope, height, layer, biome, custom attr      |
+| **Output**              | Source with overlapping parts removed                    | Only overlapping source points                      | Points with distance info or filtered by distance | Inside/accepted points, sometimes outside/rejected output |
+| **Best for**            | Removing grass under objects/zones                       | Selecting points inside override/biome area         | Soft falloff, radius influence, proximity rules   | Simple logical filtering                                  |
+| **Hard vs soft**        | Hard cut                                                 | Hard selection                                      | Soft or hard, depending on remap/filter           | Hard condition                                            |
+| **Density use**         | Usually preserves source density unless settings combine | Can combine density with mask density               | Often distance → remap → density → filter         | Can filter by `$Density` threshold                        |
+| **Bounds importance**   | **Very high**                                            | **Very high**                                       | Medium                                            | Low                                                       |
+| **Common problem**      | Wrong bounds remove too much / too little                | Wrong bounds select too much / too little           | Dense target cloud makes it heavy                 | Wrong attribute type/name                                 |
+| **Cost**                | Medium                                                   | Medium                                              | Medium → high                                     | Low                                                       |
+| **Cost grows with**     | Source count + mask complexity                           | Source count + mask complexity                      | Source count × target density/search              | Point count only                                          |
+| **Use for split?**      | Yes, gives **outside** branch                            | Yes, gives **inside** branch                        | Not ideal for clean split                         | Yes, if split is attribute-based                          |
+| **Typical split setup** | Outside = `Difference(Points, Mask)`                     | Inside = `Intersection(Points, Mask)`               | Distance → threshold/falloff                      | Inside/Outside outputs                                    |
+| **Avoid when**          | You only need attribute test                             | You need outside branch too                         | You only need simple hard mask                    | You need spatial mask                                     |
+
+
+
+
+
+## Transform points
+- `Copy Points ` - Houdini copy to points 
+- `Transform Points`  - transform  
+	- to rot up: turn on: absolute rotation 
+- `Multiplay` -  
+	- Scale :    $Scale , $Density , $Scale
+- `Select` - can select 
+- `Landscape Project` - but reset rotations 
+
+
+
+
+## Spawner
+Green nodes
+
+- `Static Mesh Spawner`
+	- This node is creating  ISM components with resulting geometry. You fire
+	- can disable just this node for debug. 
+
+## Tech 
+- `World Ray Hit Quarry` - 
+	- can get reference from physical material 
+
+- `Get Actor Property`
+- `property to parameter data` - PARAMETERS INPUT FROM BLUEPRINT 
+	- self - from actor belong ro pcg <<   
+
+Attribute partition 
+Merge attributes
+
+## Attributes 
+
+- `Match and Set `
+- `Select by Attribute`
+- 
+
+
+
+|          |                                  |             |
+| -------- | -------------------------------- | ----------- |
+| `Branch` | two execution paths              | bool        |
+| `Switch` | one of many execution paths      | int/enum    |
+| `Select` | stays in the same execution path | from a list |
+
+|                                |                                                |                         |
+| ------------------------------ | ---------------------------------------------- | ----------------------- |
+| `Get Attribute From Index`<br> | For arrays from Data Asset                     | `Partition` / `Merge`   |
+| `Attribute Filter`             | By attribute value                             |                         |
+| `Filter Attribute Elements`    |                                                |                         |
+| `Filter Data by Attribute`     | Gate graphs if an attribute exists on the data |                         |
+| `Point Filter`                 | Same idea as Attribute Filter but              | **only for Point Data** |
+
+|        |                                                                                                     |                        |
+| ------ | --------------------------------------------------------------------------------------------------- | ---------------------- |
+| Scale  | **Not size.** It _multiplies_ size.                                                                 | **relative** control   |
+| Bounds | **PCG Volume/Data stream**: you can get combined bounds. / Not for **StaticMesh**                   | **actual size in cm**: |
+| Extent | **Full size** = `Extent * 2` . **World Extent** of a mesh instance ≈ `LocalExtent * ComponentScale` |                        |
+
+
+
+## Blueprint / Control Flow / Debug / Spatial
+
+
+
+----
+# HLSL
+
+In custom HLSL node 
+
+**Declarations panel** serves as an API reference for writing your shader code. The declarations are automatically generated from the Custom HLSL node settings, such as the kernel type and input/output pin settings.
+**Shader Functions** field allows authors to create reusable functions to call in their **Shader Source**.
+**Shader Source** field is where you implement the main entry point for your kernel implementation.
+
+### Element index 
+### Data index
+
+
+
+--- 
+Data type (i.e. float3) included in definition of argument 
+
+Out is the name of output node
+```hlsl
+void Out_SetPosition(uint DataIndex, uint ElementIndex, float3 Position);
+```
+In is the name of input node
+```hlsl
+float3 In_GetPosition(uint DataIndex, uint ElementIndex);
+```
+
+
+Create Grid
+```
+float3 Position = CreateGrid3D(ElementIndex, NumPoints, -500, 500);
+float3 Scale = float3(0.3,2,1);
+Out_SetScale(Out_DataIndex,ElementIndex, Scale);
+Out_SetPosition(Out_DataIndex, ElementIndex, Position);
+```
+
+
+Additional input need declaration 
+
+
+
+----
+
+# Optimize 
+spawnuj rzec zy bez kolizji daleko 
+
+
+
+
+
+---
+# Sources 
+
+Spawn light
+https://youtu.be/osSRUEIoyOY
+[YT Adrien Logut](https://youtu.be/lYNkPYeqZVQ?t=211)
+[YT Dengojaba](https://www.youtube.com/@Dengojaba)        
+
+spawn instances [Unreal Engine 5 Tutorial - Open World Optimization: Don't use actors too much](https://youtu.be/GFzBoUeem74)
+Natural scaling density - [UnrealityBites](https://www.youtube.com/@unrealitybites763) 
+[Freetime Coder](https://www.youtube.com/watch?v=byouBYMuYPw) - basics 
+1. overview 
+2. path cut throuy other pcg by tag. 
+3. project gdir spawn points
+ 4. subgraphs 
+ 5. actor and attributes: **BP > add PCG component powinno działac**  
+https://youtu.be/nq7aqU2F6mQ?list=PLA03OHAaHgYpo0enf8p-2oEpja3grLOKZ&t=348
+  6. Sampling meshes > **copy to points mesh source** 
+  7. Custom Nodes 
+  8. jungle biom 
+[Michael Royalty](https://www.youtube.com/@MichaelRoyalty) - flowers and bends / loops  - triki ale nudnny 
+1
+25. Custom data material in spawned elements 
+https://youtu.be/5PM9dq0jWGc?list=PLzvhOHK7paz7EqFQ3SjX0WcJbHYKB-dkw&t=1122
+26. Position to middle of mesh https://youtu.be/MgXGXg8roUE?list=PLzvhOHK7paz7EqFQ3SjX0WcJbHYKB-dkw&t=99
+2
+9. Water splines https://youtu.be/e7VtqD1L19U?list=PLzvhOHK7paz7EqFQ3SjX0WcJbHYKB-dkw
+13. PCG World Ray Hit Query https://youtu.be/XiBRJAtHIDk?list=PLA03OHAaHgYpo0enf8p-2oEpja3grLOKZ
+
+ UE5.3 PCG - Ep 5 - Parameters and runtime execution https://youtu.be/0NQAQPaJ8ko
+ 
+srednie
+[Deep Dive into the Electric Dreams Project](https://youtu.be/6JUfisUhm68) 
+
+
+
+
+---
+
+
+# Guides 
+
+#### Find Actor 
+- find actor by tag 
+####  Spawn on Landscape 
+1. `Get Landscape Data`  
+2. `Surface Sampler`   
+3. `Projection`
+#### Spawn on Spline 
+1. `GetSplineData` 
+	- can from comonent if added to pcg vpoolume 
+	- can all world actors. - by tag / name / class
+2. `Spline Sampler`
+#### Spawn on Spline  w BP
+to jest spawn i jakies dodatkowe bzdurne kopiowanie scien budynku [YT](https://youtu.be/6yTw9zHrr68?list=PLzvhOHK7paz7EqFQ3SjX0WcJbHYKB-dkw)
+
+1. Create 
+	- BP Actor 
+	- BP Actor of class: PCGBlueprintElement
+	- CG Graph
+2. Add spline and pcg to BP as [...]
+3. PCG: `Get spline data` > `spline sampler`  - now BP should work out of the box
+4. in PCGBlueprintElement > Clas sdetails > Expose to library (of pcg nodes)
+
+#### Spawn on Surface
+
+```
+`World Ray Hit Querry` > `Surface Sampler`  < !!!!  spawn on world 
+ To spawno on other spawned 
+ - ignore self hits 
+ - eqxec order << DEPENDENCY (to 2 input of surface sampler)
+```
+
+
+
+-------
+
+
+
+### BP regenerate on demand: 
+![[Pasted image 20250119071451.png]]
+
+
+HLSL pcg https://youtu.be/yAJe0o3BFvM

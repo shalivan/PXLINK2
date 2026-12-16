@@ -1,0 +1,27 @@
+title: PXL&INK
+author: PXL&INK
+description: Digital&Analog observations.
+language: en
+timezone: Europe/Warsaw
+url: https://www.pxl.ink
+theme: next
+
+new_post_name: :title.md
+permalink: :name/
+use_slug_as_post_title: true
+tag_map:
+  '.HIP': dot-hip
+index_generator:
+  path: notes
+  order_by: title
+
+search:
+  path: search.json
+  field: post
+  content: true
+  format: striptags
+
+skip_render:
+  - src/**
+marked:
+  prependRoot: false
