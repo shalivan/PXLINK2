@@ -43,4 +43,8 @@ Otwórz [localhost:4000](http://localhost:4000/). Polecenie `npm run build` gene
 
 Workflow pobiera adres z ustawień Pages, kompiluje stronę i publikuje wyłącznie `public`. Działa również w podkatalogu repozytorium. Nie wymusza domeny pxl.ink. Adres w `_config.yml` jest używany przy zwykłym lokalnym buildzie.
 
-Konfiguracja NexT znajduje się w `_config.next.yml`. Motyw jest zależnością npm bez zmian w kodzie i stylach. Domyślne style ikon i animacji NexT są pobierane z CDN.
+## Wygląd i menu
+
+Logo prowadzi do chmury tagów. Skróty kategorii edytujesz w `_config.next.yml`. Etykieta RTG prowadzi do kategorii PXL. Na telefonie menu rozwija się po dotknięciu trzech kropek.
+
+Domyślnie strona otwiera się w trybie ciemnym. Przycisk **Light / Dark** zapamiętuje wybór w przeglądarce. Pliki w `theme/` rozszerzają NexT bez zmian w kodzie pakietu npm. Kolory są w `variables.styl` i `styles.styl`. Skrypt `scripts/fonts.js` dołącza do buildu Lato i ikony Font Awesome z lokalnych zależności npm.

@@ -9,6 +9,8 @@
     "start": "hexo server"
   },
   "dependencies": {
+    "@fontsource/lato": "5.3.1",
+    "@fortawesome/fontawesome-free": "7.3.1",
     "hexo": "8.1.2",
     "hexo-generator-archive": "2.0.0",
     "hexo-generator-category": "2.0.0",

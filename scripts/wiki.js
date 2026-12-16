@@ -3,6 +3,17 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
+// Tags and categories share a list with descriptions. Keep the NexT archive as-is.
+hexo.extend.filter.register('before_generate', () => {
+  const list = fs.readFileSync(path.join(hexo.base_dir, 'theme/list.njk'), 'utf8');
+  for (const type of ['category', 'tag']) hexo.theme.setView(type + '.njk', list);
+});
+
+// Keep NexT's TOC and tabs, but replace its automatic sidebar dismissal.
+hexo.extend.filter.register('after_generate', () => {
+  hexo.route.set('js/sidebar.js', fs.readFileSync(path.join(hexo.base_dir, 'theme/sidebar.js')));
+});
+
 // Keep NexT search usable without a separate CDN request for the search client.
 hexo.extend.generator.register('search-client', () => ({
   path: 'js/search-db.js',
@@ -22,6 +33,8 @@ hexo.extend.filter.register('before_generate', () => {
 }, 5);
 
 hexo.extend.filter.register('before_post_render', post => {
+  // A lone period is a placeholder in a few of the original notes.
+  if (post.description === '.') post.description = '';
   post.content = post.content
     .replace(/{%\s*comment\s*%}[\s\S]*?{%\s*endcomment\s*%}/g, '')
     .replace(/!\[\[([^\]|\n]+\.(?:png|jpe?g|svg|gif|webp))(?:\|[^\]\n]*)?\]\]/gi, (_, file) => {

@@ -1,0 +1,31 @@
+{% extends '_layout.njk' %}
+{% import '_macro/sidebar.njk' as sidebar with context %}
+{% set kind = 'tag' if page.tag else 'category' %}
+{% set name = page.tag or page.category %}
+
+{% block title %}{{ __('title.' + kind) }}: {{ name | escape }} | {{ title }}{% endblock %}
+{% block class %}{{ kind }} posts-collapse{% endblock %}
+
+{% block content %}
+  <div class="post-block">
+    <div class="post-content">
+      <div class="collection-title">
+        <h1 class="collection-header">{{ name | escape }}</h1>
+      </div>
+      {% for post in page.posts.toArray() %}
+        <article>
+          <header class="post-header">
+            <div class="post-title">
+              <a class="post-title-link" href="{{ url_for(post.path) }}">{{ (post.title or __('post.untitled')) | escape }}</a>
+              {% if post.description -%}
+                <span class="post-description">{{ post.description | escape }}</span>
+              {%- endif %}
+            </div>
+          </header>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+{% endblock %}
+
+{% block sidebar %}{{ sidebar.render(false) }}{% endblock %}

@@ -1,4 +1,5 @@
 title: PXL&INK
+subtitle: Snaps, Scraps, Snippets & Shit
 author: PXL&INK
 description: Digital&Analog observations.
 language: en
@@ -14,6 +15,10 @@ tag_map:
 index_generator:
   path: notes
   order_by: title
+category_generator:
+  per_page: 0
+tag_generator:
+  per_page: 0
 
 search:
   path: search.json

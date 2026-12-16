@@ -1,0 +1,10 @@
+<script>
+  // Apply the stored choice before the first paint, even on a direct post link.
+  try {
+    if (localStorage.getItem('pxl-theme') === 'light') {
+      document.documentElement.dataset.theme = 'light';
+    }
+  } catch {}
+</script>
+<link rel="stylesheet" href="{{ url_for('/lib/lato/400.css') }}">
+<link rel="stylesheet" href="{{ url_for('/lib/lato/700.css') }}">

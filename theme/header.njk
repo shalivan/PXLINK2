@@ -1,0 +1,36 @@
+<button type="button" class="theme-switch">
+  <span></span><i aria-hidden="true"></i>
+</button>
+<script>
+  (() => {
+    const root = document.documentElement;
+    const menu = document.querySelector('.main-menu');
+    const search = menu.querySelector('.popup-trigger');
+    search.title = search.textContent.trim();
+    search.setAttribute('aria-label', search.title);
+    search.replaceChildren(search.querySelector('i'), '.');
+    search.tabIndex = 0;
+    search.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        search.click();
+      }
+    });
+
+    const button = document.querySelector('.theme-switch');
+    function render() {
+      const light = root.dataset.theme === 'light';
+      button.querySelector('i').className = light ? 'fa fa-moon fa-fw' : 'fa fa-sun fa-fw';
+      button.querySelector('span').textContent = light ? 'Dark' : 'Light';
+      button.title = light ? 'Switch to dark mode' : 'Switch to light mode';
+      button.setAttribute('aria-label', button.title);
+      document.querySelector('meta[name="theme-color"]').content = light ? '#ffffff' : '#262728';
+    }
+    button.addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+      try { localStorage.setItem('pxl-theme', root.dataset.theme); } catch {}
+      render();
+    });
+    render();
+  })();
+</script>

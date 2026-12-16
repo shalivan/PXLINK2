@@ -1,12 +1,41 @@
 scheme: Muse
-darkmode: true
+footer:
+  icon:
+    color: "#f9bf47"
+sidebar:
+  position: right
+  display: hide
+# Use the explicit color-scheme selected in the header, independently of the OS.
+darkmode: false
+lightdark:
+  enable: true
+motion:
+  enable: false
+custom_file_path:
+  head: theme/head.njk
+  header: theme/header.njk
+  variable: theme/variables.styl
+  style: theme/styles.styl
+font:
+  enable: true
+  global:
+    external: false
+    family: Lato
+codeblock:
+  theme:
+    light: base16/eighties
 menu:
-  home: / || fa fa-home
-  Notes: /notes/ || fa fa-book
-  categories: /categories/ || fa fa-layer-group
+  VEX: /categories/VEX/ || fa fa-code
+  DOP: /categories/DOP/ || fa fa-cubes
+  HOU: /categories/HOU/ || fa fa-cube
+  DTA: /categories/DTA/ || fa fa-chart-column
+  RTG: /categories/PXL/ || fa fa-tv
+  ART: /categories/ART/ || fa fa-paintbrush
+  PSY: /categories/PSY/ || far fa-lightbulb
 local_search:
   enable: true
 vendors:
+  fontawesome: /lib/icons/css/all.min.css
   local_search: /js/search-db.js
 post_meta:
   created_at: false
