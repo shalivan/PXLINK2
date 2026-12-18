@@ -12,7 +12,7 @@ aliases:
 ---
 aRelated notes: [Composition Camera](/camera/), [Color](/color/), [Modeling](/modeling/), [Sculpting](/sculpting/) ,[Characters](/characters/), [Lighting](/lighting/)  
 
- {% comment %} [[Modeling]], [[Modeling_Foliage]]  [[Color]] [[Sculpting]] [[Procedural]][[Material]]  [[VisualDesign]][[Lighting]][[Paint|paint]][[VFX|vfx]][[Fractals]][[Procedural]][[Lore]][[LevelDesign]][[Characters]][[U_Animation]][[Camera]] [[Ludology]][[Narratology]][[Perception]]  [[Art_History]] {% endcomment %}
+ {% comment %} [[Modeling]], [[Modeling_Foliage]]  [[Color]] [[Sculpting]] [[Procedural]][[Material]]  [[VisualDesign]][[Lighting]][[Paint|paint]][[VFX|vfx]][[Fractals]][[Procedural]][[Lore]][[LevelDesign]][[Characters]][[U_Animation]][[Camera]] [[Ludology]][[Narratology]][[Perception]]  [[Art History]] {% endcomment %}
 
 
 https://www.logo-archive.org/
