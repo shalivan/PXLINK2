@@ -17,7 +17,7 @@ aliases:
   - upcg
 ---
 Related notes: [Procedural](/procedural/), [Level Design](/leveldesign/)
- {% comment %}  [[Procedural|procedural]] [[LevelDesign|leveldesing]] {% endcomment %}
+ {% comment %}  [[Procedural|procedural]] [[Level Design|leveldesing]] {% endcomment %}
 
 # [PCG](https://docs.unrealengine.com/5.2/en-US/procedural-content-generation-overview/)
 Data driven Scriptable procedural content framework.  PCG is **data transformation pipeline** Spawn meshes on points. We can **cache** and reuse calculations. Dependences: you can remove points from bigger assembly. You can spawn on level or on runtime. Smaller detail (without collision which is expensive to spawn) should be spawned Runtime to not overload RAM. 

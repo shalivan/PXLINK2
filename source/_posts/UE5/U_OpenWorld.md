@@ -14,7 +14,7 @@ permalink: /u_openworld/
 aliases:
   - u_openworld
 ---
-> Obsidian: [[LevelDesign]] [[U_PCG]] 
+> Obsidian: [[Level Design]] [[U_PCG]] 
 
 
 

@@ -14,7 +14,7 @@ permalink: /u_world/
 aliases:
   - uworld
 ---
-> Obsidian: [[LevelDesign]] [[U_PCG]] 
+> Obsidian: [[Level Design]] [[U_PCG]] 
 
 
 

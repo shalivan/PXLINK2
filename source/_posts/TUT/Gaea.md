@@ -14,7 +14,7 @@ description: Configs
 permalink: /gaea/
 ---
 > Pxlink: [TUT](/tutmain/) [Material data](/matdata/)   
-> Obsidian: [[TUT]]   [[Material]] [[Color]]  [[Procedural]]  [[Modeling]] [[LevelDesign]] [[Lore]] [[Heightfields]]
+> Obsidian: [[TUT]]   [[Material]] [[Color]]  [[Procedural]]  [[Modeling]] [[Level Design]] [[Lore]] [[Heightfields]]
 
 
 

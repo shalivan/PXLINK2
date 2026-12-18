@@ -13,7 +13,7 @@ aliases:
   - speedtree
 ---
 
-{% comment %} [[Modeling]], [[Art]] [[Modeling_Foliage]] [[LSystem]]  [[Color]]  [[Procedural]] [[Material]] {% endcomment %}
+{% comment %} [[Modeling]], [[Art]] [[Modeling Foliage]] [[LSystem]]  [[Color]]  [[Procedural]] [[Material]] {% endcomment %}
 
 # Speed tree
 

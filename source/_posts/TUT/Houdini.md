@@ -549,14 +549,14 @@ C:\Program Files\Side Effects Software\Houdini 18.0.432\bin\Gplay - przegladarka
 
 ![[attribdelete.svg]]
 ![](/src/hou/cfg/wheel1.png)
->  [[TUT]] [[Rendering]]  [[Material]] [[Color]]  [[Procedural]]  [[Math]] [[Gaea]] [[Substance_Designer]] [[Modeling]] [[Modeling_Foliage]]
+>  [[TUT]] [[Rendering]]  [[Material]] [[Color]]  [[Procedural]]  [[Math]] [[Gaea]] [[Substance_Designer]] [[Modeling]] [[Modeling Foliage]]
 
 
 > [[LSystem]]  [[Karma]] [[04-01-01-Mantra]] [[Heightfields]]  [[CHOP]] [[PDG]]  [[CFX]]  [[LAB]] [[COP]] [[USD]]  [[13-01-01_VOP]] [[SOP]] [[SOP-curves]]
 
 > [[Noise]] [[V_DrawCurves]] [[02-Vex_Volume]] [[V_Measure]] [[13-01-01_VOP]] [[V_Orientation]] [[V_Strings]]  [[V_Expressions]]  [[V_Attribs]] [[V_Syntax]]  [[Python-hou]]
 
-> [[FLIP]] [[PYRO_Dense]] [[RBD_SOP]] [[RBD]] [[Vellum]] [[Vellum_SOP]]
+> [[FLIP]] [[PYRO Dense]] [[RBD SOP]] [[RBD]] [[Vellum]] [[Vellum SOP]]
 
 
 #### Match translate

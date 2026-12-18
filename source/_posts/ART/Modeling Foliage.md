@@ -13,7 +13,7 @@ aliases:
 ---
 Related notes: [Modeling](/modeling/),  [Sculpting](/sculpting/), [Speed Tree](/speedtree/) lsys
 
-{% comment %} [[Art]]   [[SpeedTree]]  [[Modeling]], [[Modeling_Foliage]]  [[Color]] [[Sculpting]] [[Procedural]] [[Material]]  [[VisualDesign]] [[Paint]]  [[Procedural]]  [[LevelDesign]]  {% endcomment %}
+{% comment %} [[Art]]   [[SpeedTree]]  [[Modeling]], [[Modeling Foliage]]  [[Color]] [[Sculpting]] [[Procedural]] [[Material]]  [[Visual Design]] [[Paint]]  [[Procedural]]  [[Level Design]]  {% endcomment %}
 
 # Vegetation modeling
 

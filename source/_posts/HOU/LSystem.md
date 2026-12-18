@@ -14,7 +14,7 @@ permalink: /lsystem/
 
 
 > Pxlink:
->Obsidian:   [[Modeling_Foliage]] [[Procedural]] [[SpeedTree]]
+>Obsidian:   [[Modeling Foliage]] [[Procedural]] [[SpeedTree]]
 
 
 [SOP_L.hiplc](/src/hip/SOP_L.hiplc)

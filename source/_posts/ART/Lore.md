@@ -12,7 +12,7 @@ permalink: /lore/
 aliases:
   - lore
 ---
-> [[Narratology]]  [[Ludology]]  [[GameDesign]]  [[LevelDesign]]  [[Architecture]]
+> [[Narratology]]  [[Ludology]]  [[GameDesign]]  [[Level Design]]  [[Architecture]]
 
 
 

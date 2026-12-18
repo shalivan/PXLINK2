@@ -12,7 +12,7 @@ aliases:
 ---
 Related notes: [[DTA]], [[/res/]] 
  
- {% comment %} [[Paint]]  [[Art]] [[VisualDesign]] [[Lighting]] [[VFX]]   [[Res]]   {% endcomment %}
+ {% comment %} [[Paint]]  [[Art]] [[Visual Design]] [[Lighting]] [[VFX]]   [[Res]]   {% endcomment %}
 
 
 

@@ -12,7 +12,7 @@ aliases:
   - modeling
 ---
 Related notes:  [[Art]] 
- {% comment %} [[Modeling_Foliage]]  [[Sculpting]] [[Art]] {% endcomment %}
+ {% comment %} [[Modeling Foliage]]  [[Sculpting]] [[Art]] {% endcomment %}
 
 
 ```
