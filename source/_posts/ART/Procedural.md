@@ -13,7 +13,7 @@ permalink: /procedural/
 aliases:
   - procedural
 ---
-> [[Art]]  [[U_PCG]]
+> [[Art]]  [[U PCG]]
 
 [Wiki Patterns In Nature ](https://en.wikipedia.org/wiki/Patterns_in_nature)
 Houdini music:

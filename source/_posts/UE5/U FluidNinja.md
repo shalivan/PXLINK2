@@ -16,7 +16,7 @@ permalink: /ufluidninja/
 aliases:
   - ufluidninja
 ---
-> Obsidian: [[VFX|VFX]] [[U_Niagara|Niagara]]
+> Obsidian: [[VFX|VFX]] [[U Niagara|Niagara]]
 
 # Fluid Ninja Live 
 **Input**  

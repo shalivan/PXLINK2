@@ -15,7 +15,7 @@ aliases:
 Related notes: [Ludology](/ludology/)  [Game Design](/gamedesign/)    [Game Mechanics](/gamemechanics/)    [Game Theory](/gametheory/)   [Level Design](/leveldesign/)  [Taxonomy](/puzzle/)
 
  
- {% comment %}  [[GameDesign]]  [[GameTheory]]   [[Classic_Mechanics]]  [[MechanicsSingle]] [[Ludology]] [[GameTheory]]  [[Lore]]  {% endcomment %}
+ {% comment %}  [[Game Design]]  [[Game Theory]]   [[Classic Mechanics]]  [[Mechanics Single]] [[Ludology]] [[Game Theory]]  [[Lore]]  {% endcomment %}
 
 
 #### **Interaction patterns**

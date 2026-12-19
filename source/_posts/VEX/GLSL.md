@@ -12,8 +12,8 @@ tags:
   - GameDev
 permalink: /glsl/
 ---
-> Obsidian:  [[HLSL]] [[U_Shaders]] [[Shading]]
-> Obsidian:  [[HLSL]] [[U_Shaders]] [[Shading]]
+> Obsidian:  [[HLSL]] [[U Shaders]] [[Shading]]
+> Obsidian:  [[HLSL]] [[U Shaders]] [[Shading]]
 
 
 [the book of shaders](https://thebookofshaders.com/05/)

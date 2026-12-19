@@ -12,7 +12,7 @@ aliases:
 ---
 Related notes:  [Composition Camera](/camera/)  [Color](/color/)  [Modeling](/modeling/)  [Sculpting](/sculpting/)    [Characters](/characters/)  [Lighting](/lighting/)   [Perception](/perception/)
  
- {% comment %}  [[Art]] [[Modeling]], [[Art]] [[Modeling Foliage]]  [[Color]] [[Sculpting]] [[Procedural]]  [[Paint|paint]] [[VFX|vfx]] [[Procedural]] [[Level Design]] [[Characters]] [[U_Animation]] [[Camera]]  [[Perception]]  {% endcomment %}
+ {% comment %}  [[Art]] [[Modeling]], [[Art]] [[Modeling Foliage]]  [[Color]] [[Sculpting]] [[Procedural]]  [[Paint|paint]] [[VFX|vfx]] [[Procedural]] [[Level Design]] [[Characters]] [[U Animation]] [[Camera]]  [[Perception]]  {% endcomment %}
 
 
 # Visual Design 

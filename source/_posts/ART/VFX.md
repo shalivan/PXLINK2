@@ -13,7 +13,7 @@ aliases:
   - vfx
 ---
 [[Art|art]]
-[[U_Niagara|niagara]]
+[[U Niagara|niagara]]
 [[02-01-01-U_Niagara_Module|niagaramodules]]
 [[03-01-01-U_Niagara_Interfaces|niagaraintrerfaces]]
 

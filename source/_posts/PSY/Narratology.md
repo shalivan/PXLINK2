@@ -16,7 +16,7 @@ aliases:
 ---
 
 
->Obsidian:   [Ludology](/ludology/)  / [[Ludology|ludology]]  [Game Design](/gamedesign/)    / [[GameDesign|gamedesign]]  [Lore](/lore/)  / [[Lore|lore]]
+>Obsidian:   [Ludology](/ludology/)  / [[Ludology|ludology]]  [Game Design](/gamedesign/)    / [[Game Design|gamedesign]]  [Lore](/lore/)  / [[Lore|lore]]
 
 
 # Medium

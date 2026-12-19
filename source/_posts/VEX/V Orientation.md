@@ -9,7 +9,7 @@ tags:
   - Houdini
 permalink: /orient/
 ---
-> Obsidian:  [[V_Expressions]] [[V_Attribs]] [[V_Syntax]] [[V_Strings]] [[V_Measure]] [[03-_V_Curves]]
+> Obsidian:  [[V Expressions]] [[V Attribs]] [[V Syntax]] [[V Strings]] [[V Measure]] [[V Curves]]
 
 
 #### Angle

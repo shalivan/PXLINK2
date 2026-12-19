@@ -16,7 +16,7 @@ aliases:
 ---
 [Material data](/matdata/) 
 
-> [[Material]]  [[Shading]]  [[U_Rendering]]  [[U_Optimisation]]  [[Karma]]  [[04-01-01-Mantra]]  [[USD]] [[U_Rendering]]
+> [[Material]]  [[Shading]]  [[U Rendering]]  [[U Optimisation]]  [[Karma]]  [[04-01-01-Mantra]]  [[USD]] [[U Rendering]]
 
 render can be parallelized // sim - big gpu with massive vram! one gpu!
 

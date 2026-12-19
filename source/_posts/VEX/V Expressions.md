@@ -9,7 +9,7 @@ tags:
 - Code
 permalink: /vexpressions/
 ---
-> Obsidian:  [[V_Attribs]] [[V_Syntax]] [[V_Strings]] [[V_Orientation]] [[V_Measure]] [[03-_V_Curves]]
+> Obsidian:  [[V Attribs]] [[V Syntax]] [[V Strings]] [[V Orientation]] [[V Measure]] [[V Curves]]
 
 
 

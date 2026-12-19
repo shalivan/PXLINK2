@@ -14,7 +14,7 @@ permalink: /u_editor/
 aliases:
   - u_editor
 ---
-> Obsidian: [[Level Design]] [[U_PCG]]  [[U_World]] [[U_Niagara]] [[U_Animation]] [[U_BP]] [[U_Audio]] [[U_Shaders]]
+> Obsidian: [[Level Design]] [[U PCG]]  [[U World]] [[U Niagara]] [[U Animation]] [[U BP]] [[U Audio]] [[U Shaders]]
 
 ###  Data Layers
 granular level of control over loads.

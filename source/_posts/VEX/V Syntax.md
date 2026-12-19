@@ -9,7 +9,7 @@ tags:
   - Houdini
 permalink: /vex/
 ---
-> Obsidian:  [[V_Expressions]]  [[V_Attribs]]  [[V_Strings]] [[V_Orientation]] [[V_Measure]] [[03-_V_Curves]]
+> Obsidian:  [[V Expressions]]  [[V Attribs]]  [[V Strings]] [[V Orientation]] [[V Measure]] [[V Curves]]
 
 
 

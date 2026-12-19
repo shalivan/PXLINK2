@@ -12,7 +12,7 @@ tags:
   - GameDev
 permalink: /ufeatures/
 ---
-> Obsidian: [[U_Code]] [[U_Rendering]] [[U_Animation]]
+> Obsidian: [[U Code]] [[U Rendering]] [[U Animation]]
 
 # Cloth (character)
 create apex asset and paint it

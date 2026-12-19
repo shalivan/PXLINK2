@@ -15,7 +15,7 @@ aliases:
   - ludology
 ---
 
-{% comment %} [[GameDesign]]  [[GameTheory]]   [[Classic_Mechanics]]  [[MechanicsSingle]] [[Ludology]] [[GameTheory]]  [[Lore]] {% endcomment %}
+{% comment %} [[Game Design]]  [[Game Theory]]   [[Classic Mechanics]]  [[Mechanics Single]] [[Ludology]] [[Game Theory]]  [[Lore]] {% endcomment %}
 
 Concept of games in a Broad context of media. Oral Stories > Theater > Books > Film > Radio > TV > Games > AR.  And differences: Books - imagine, movie - see, games - act. 
 "The Medium is the Message" - Marshall McLuhan

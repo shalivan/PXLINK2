@@ -11,7 +11,7 @@ tags:
   - GameDev
 permalink: /uanimation/
 ---
-> Obsidian: [[U_Physics]] [[U_BP]] [[U_Code]]
+> Obsidian: [[U Physics]] [[U BP]] [[U Code]]
 
 ```
 ### animatpon

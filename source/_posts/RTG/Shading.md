@@ -14,7 +14,7 @@ aliases:
   - mat
 ---
 > Pxlink: [DTA](/categories/DTA/) [Camera](/camera/) / [Algebra](/algebra/) / [Rendering](/rendering/) / [Mat Data](/matdata/)  
->Obsidian: [[DTA]] [[Rendering|Rendering]] / [[Material|matdata]] / [[Substance_Designer|substancedesigner]] / [[U_Optimisation|uoptimization]] [[Modeling]] [[Modeling Foliage]]  [[U_Shaders]]
+>Obsidian: [[DTA]] [[Rendering|Rendering]] / [[Material|matdata]] / [[Substance Designer|substancedesigner]] / [[U Optimisation|uoptimization]] [[Modeling]] [[Modeling Foliage]]  [[U Shaders]]
 
 > External links: 
 >[Cg encyclopedia](https://chrisbrejon.com/articles/albedo-and-pointers-gamut/)

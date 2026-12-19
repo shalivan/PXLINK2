@@ -11,7 +11,7 @@ description: KineFX - Rigs, Retarget, Animation
 permalink: /kfx/
 ---
 Related notes: [CFX](/cfx/), [Unreal Animation](/uanimation/), [Animation](/animation/)  
-{% comment %} [[Animation]] [[CFX]] [[U_Animation]] {% endcomment %}
+{% comment %} [[Animation]] [[CFX]] [[U Animation]] {% endcomment %}
 Files: [SOP_KineFX.hiplc](/src/hip/SOP_KineFx.hiplc)  
 
 ---

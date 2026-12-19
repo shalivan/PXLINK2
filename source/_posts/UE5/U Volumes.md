@@ -13,7 +13,7 @@ tags:
   - CG
 permalink: /uvolume/
 ---
-> Obsidian: [[Rendering]]  [[Shading]] [[U_Rendering]]
+> Obsidian: [[Rendering]]  [[Shading]] [[U Rendering]]
 
 
 [pxl.ink Unreal Rendering Features](/urendering/)   

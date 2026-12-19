@@ -14,7 +14,7 @@ aliases:
 ---
 Related notes: [Ludology](/ludology/)  [Game Design](/gamedesign/)    [Game Mechanics](/gamemechanics/)    [Game Theory](/gametheory/)   [Level Design](/leveldesign/)  
 
-[[GameDesign]]  [[GameTheory]]   [[Classic_Mechanics]]  [[MechanicsSingle]] [[Ludology]] [[GameTheory]]  [[Lore]]
+[[Game Design]]  [[Game Theory]]   [[Classic Mechanics]]  [[Mechanics Single]] [[Ludology]] [[Game Theory]]  [[Lore]]
 
 Depth (space of possibilities) vs complexity (number of elements)
 

@@ -12,7 +12,7 @@ tags:
   - GameDev
 permalink: /hlsl/
 ---
-> Obsidian:  [[GLSL]] [[U_Shaders]] [[Shading]]
+> Obsidian:  [[GLSL]] [[U Shaders]] [[Shading]]
 
 
 avoiding conditionals  

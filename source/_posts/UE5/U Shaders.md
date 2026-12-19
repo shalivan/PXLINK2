@@ -14,7 +14,7 @@ permalink: /uoptimizationshaders/
 aliases:
   - uoptimizationshaders
 ---
-> Obsidian: [[U_BP]] [[U_Code]]  [[U_Optimisation]] [[U_Rendering]]
+> Obsidian: [[U BP]] [[U Code]]  [[U Optimisation]] [[U Rendering]]
 
 
 https://calvinatorrtech.art.blog/2023/12/20/optimizing-shaders-in-unreal-engine/

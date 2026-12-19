@@ -15,7 +15,7 @@ aliases:
 ---
 Related notes: [Lighting](/lighting/), [Unreal Light](/ulight/)
 
-{% comment %} [[Lighting|lighting]] [[U_Lighting|ulight]] {% endcomment %}
+{% comment %} [[Lighting|lighting]] [[U Lighting|ulight]] {% endcomment %}
 
 
 

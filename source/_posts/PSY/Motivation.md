@@ -14,7 +14,7 @@ aliases:
 ---
 
 [[Ludology|ludology]]
-[[GameDesign|gamedesign]]
+[[Game Design|gamedesign]]
 [[Personality|personality]]
 
 

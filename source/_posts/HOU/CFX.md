@@ -9,7 +9,7 @@ description: Groom, Fur, Feather, Muscles
 permalink: /cfx/
 ---
 > Pxlink: [KFX](/kfx/), [Unreal Animation](/uanimation/), [Animation](/animation/)   
->Obsidian:  [[Animation]] [[KFX]] [[U_Animation]]
+>Obsidian:  [[Animation]] [[KFX]] [[U Animation]]
 
 
 Realistic skin deformations 

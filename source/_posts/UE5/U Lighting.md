@@ -17,7 +17,7 @@ aliases:
 ---
 Related notes: [Lighting](/lighting/), [Light](/light/), [Unreal Rendering](/urendering/)
 
-{% comment %} [[Lighting]] [[U_Rendering]] [[Rendering]] {% endcomment %}
+{% comment %} [[Lighting]] [[U Rendering]] [[Rendering]] {% endcomment %}
 
 
 Sky is black and the sun is white

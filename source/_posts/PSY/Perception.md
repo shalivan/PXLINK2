@@ -16,7 +16,7 @@ aliases:
 
 Related notes: 
 
- {% comment %}  [[Cognition]] [[Perception]]  [[18-01-Conciousness]]  [[Personality]]  [[Motivation]]  {% endcomment %}
+ {% comment %}  [[Cognition]] [[Perception]]  [[Conciousness]]  [[Personality]]  [[Motivation]]  {% endcomment %}
 
 
 ```

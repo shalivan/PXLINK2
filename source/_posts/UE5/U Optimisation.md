@@ -14,7 +14,7 @@ permalink: /uoptimization/
 aliases:
   - uoptimization
 ---
-> Obsidian: [[U_BP]] [[U_Code]] [[U_Shaders]] [[U_Rendering]]
+> Obsidian: [[U BP]] [[U Code]] [[U Shaders]] [[U Rendering]]
 
 HOW TO UE5:
 build modular pieces with same materials!

@@ -9,7 +9,7 @@ tags:
   - Houdini
 permalink: /attribs/
 ---
-> Obsidian:  [[V_Expressions]]  [[V_Syntax]] [[V_Strings]] [[V_Orientation]] [[V_Measure]] [[03-_V_Curves]]
+> Obsidian:  [[V Expressions]]  [[V Syntax]] [[V Strings]] [[V Orientation]] [[V Measure]] [[V Curves]]
 
 
 [Vexpressions](/vexpressions/)  

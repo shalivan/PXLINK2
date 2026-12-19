@@ -16,7 +16,7 @@ permalink: /niagara/
 aliases:
   - niagara
 ---
-> Obsidian: [[U_FluidNinja| Fluid Ninja]] [[VFX|VFX]]
+> Obsidian: [[U FluidNinja| Fluid Ninja]] [[VFX|VFX]]
 
 Optimisation : 
 -Effect Types - like texture groups backbone of optimisation and scalability 

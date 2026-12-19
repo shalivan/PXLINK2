@@ -14,7 +14,7 @@ aliases:
   - ubp
 ---
 Related notes: [Unreal Code](/ucode/) [Code](/code/) 
-{% comment %} [[Code]]  [[U_Code]] [[U_Optimisation]]  [[U_PCG]] {% endcomment %}
+{% comment %} [[Code]]  [[U Code]] [[U Optimisation]]  [[U PCG]] {% endcomment %}
 
 https://benui.ca/unreal/subsystem-singleton/
 **size map** - on BP to check dependencies

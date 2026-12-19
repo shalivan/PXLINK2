@@ -13,7 +13,7 @@ tags:
 permalink: /opencl_cop/
 ---
 > PxlInk:
-> Obsidian:  [[HLSL]] [[U_Shaders]] [[Shading]]
+> Obsidian:  [[HLSL]] [[U Shaders]] [[Shading]]
 
 
 [Junichiro Horikawa](https://www.youtube.com/watch?v=tksYIBRcylU "https://www.youtube.com/watch?v=tksYIBRcylU")

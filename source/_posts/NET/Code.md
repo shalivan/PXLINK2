@@ -8,7 +8,7 @@ tags:
 permalink: /code/
 ---
 Related notes: [Unreal Code](/ucode/) [Unreal Blueprint](/ubp/)
-{% comment %} [[Code]]  [[U_Code]] [[U_BP]] [[U_Optimisation]]  [[U_PCG]] {% endcomment %}
+{% comment %} [[Code]]  [[U Code]] [[U BP]] [[U Optimisation]]  [[U PCG]] {% endcomment %}
 
 
 

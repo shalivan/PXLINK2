@@ -14,7 +14,7 @@ aliases:
   - ucode
 ---
 Related notes: [Unreal Blueprint](/ubp/) [Code](/code/) 
-{% comment %} [[U_Optimisation]]  [[U_BP]]  [[U_Rendering]]  [[U_Code]] {% endcomment %}
+{% comment %} [[U Optimisation]]  [[U BP]]  [[U Rendering]]  [[U Code]] {% endcomment %}
 # Unreal
 
 Dont mix logic and assets !
